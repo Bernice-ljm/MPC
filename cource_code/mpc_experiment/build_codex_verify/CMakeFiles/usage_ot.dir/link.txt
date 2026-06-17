@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/usage_ot.dir/src/usage/usage_ot.cpp.o -o usage_ot  /usr/lib/x86_64-linux-gnu/libcrypto.so 
